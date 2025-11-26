@@ -1,2 +1,2 @@
-# Jira_Practice
-This is for practice. 
+
+This is updated text for testing PR
